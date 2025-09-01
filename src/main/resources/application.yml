@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: coffeestore
+  profiles:
+    active: local
+
+---
+spring:
+  config:
+    activate:
+      on-profile: local
+server:
+  port: 8080
